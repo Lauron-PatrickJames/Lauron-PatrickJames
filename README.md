@@ -6,7 +6,7 @@ I'm a 4th-year IT student at De La Salle University – Dasmariñas and a backen
 
 ### Projects
 
-**[AniSkolar](https://patjeyms.dev/projects/aniskolar)** is a scholarship portal for DLSU-D that brings 15 scholarship offices into one system. It's my capstone with a team of 3, and I'm the lead full stack developer.<br>
+**[AniSkolar](https://patjeyms.dev/projects/aniskolar)** is a scholarship portal for DLSU-D, built for 15 scholarship offices. It's my capstone with a team of 3, and I'm the lead full stack developer.<br>
 React, TypeScript, Node.js, Express, MongoDB, Azure<br>
 [How we built it](https://patjeyms.dev/projects/aniskolar) · [Live site](https://www.aniskolar.com/) · [Frontend](https://github.com/Lauron-PatrickJames/AniSkolar_Frontend) · [Backend](https://github.com/Lauron-PatrickJames/AniSkolar_Backend)
 
@@ -21,4 +21,4 @@ React, Angular, Node.js, Express, NestJS, .NET<br>
 MongoDB, PostgreSQL, Azure, Docker<br>
 Playwright, Vitest, Gemini API
 
-I'm looking for an internship, and I'm open to project work. [Say hello!](https://patjeyms.dev/#contact)
+I'm looking for a 486-hour practicum starting January 2027. [Say hello!](https://patjeyms.dev/#contact)
