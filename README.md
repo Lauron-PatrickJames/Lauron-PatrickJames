@@ -1,4 +1,4 @@
-<a href="https://patjeyms.dev"><img src="./assets/banner.svg" alt="Postcard that says: hi, I'm Pat. IT student at DLSU-D. I build web apps and test AI models." width="100%"></a>
+<a href="https://patjeyms.dev"><img src="./assets/postcard.svg" alt="Postcard that says: hi, I'm Pat. IT student at DLSU-D. I build web apps and test AI models." width="100%"></a>
 
 I'm a 4th-year IT student at De La Salle University – Dasmariñas and a backend AI engineering intern at FlyRank AI. I also edit video, take photos, and write ordinances for my college's student government.
 
