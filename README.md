@@ -21,4 +21,4 @@ React, Angular, Node.js, Express, NestJS<br>
 MongoDB, PostgreSQL, Azure, Docker<br>
 Playwright, Vitest, Gemini API
 
-I'm looking for a 486-hour practicum starting January 2027. [Say hello!](https://patjeyms.dev/#contact)
+I'm looking for a 486-hour practicum. [Say hello!](https://patjeyms.dev/#contact)
